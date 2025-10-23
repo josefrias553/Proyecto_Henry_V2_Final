@@ -4,6 +4,8 @@
 
 Este proyecto tiene como objetivo realizar un **pipeline ETL** desde datos crudos (`raw`) hasta datos procesados (`bronze`) semi listos para análisis y uno listo para **Machine Learning** (`ml`).
 
+Cabe recalcar que, debido al peso de la carpeta data, no fue posible subirla al repositorio de GitHub, por lo que se encuentra excluida del mismo.
+
 ---
 
 ## 🗂 Estructura de carpetas
@@ -113,5 +115,6 @@ ML Dataset Parquet (data/ml)
 ---
 
 ## 📝 Notas adicionales
+
 
 - El pipeline ETL es **modular**, permitiendo agregar nuevas transformaciones o validaciones fácilmente.
